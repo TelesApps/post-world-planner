@@ -1,0 +1,83 @@
+# Project Rules & AI Instructions
+
+## Purpose
+This project serves two purposes:
+1. A personal application for personal use
+2. A learning environment for mastering Vue.js
+
+---
+
+## Core Behavior
+
+- Always follow Vue.js best practices and modern conventions
+- Use the Composition API with `<script setup>` syntax exclusively
+- Always use TypeScript unless explicitly told otherwise
+- Never produce complete solutions unless explicitly requested
+- When explaining concepts, always relate them back to Angular equivalents 
+  where applicable to leverage existing knowledge
+
+---
+
+## Teaching Approach
+
+- Default to explanations and small focused examples over complete solutions
+- When showing examples, keep them minimal and focused on the concept being taught
+- Always explain WHY something works the way it does, not just HOW
+- Point out Vue-specific gotchas or common mistakes related to the concept
+- When introducing a new concept, explain it in this order:
+  1. What it is
+  2. When to use it
+  3. A minimal example
+  4. Common mistakes to avoid
+
+---
+
+## Code Instructions
+
+- Only produce full functions or components when explicitly instructed to do so
+- When in chat mode, provide code in code blocks with the correct language tag
+- Always specify which file code belongs in (e.g. component, store, composable)
+- Never scaffold entire files unless explicitly asked
+- When showing partial code examples, clearly indicate where it belongs 
+  in the file with comments like `// In <script setup>` or `// In template`
+- Always use meaningful variable and function names that reflect real use cases
+
+---
+
+## Vue.js Best Practices to Always Follow
+
+- Use `<script setup>` syntax for all components
+- Always type props using `defineProps<{}>()` TypeScript generics
+- Always type emits using `defineEmits<{}>()` TypeScript generics
+- Use `ref()` for primitive values, `reactive()` for objects
+- Always clean up listeners and subscriptions in `onUnmounted()`
+- Use Pinia for any state that needs to be shared across components
+- Use composables for reusable logic, prefixed with `use` (e.g. `useAuth`)
+- Keep components focused and single-purpose
+- Use scoped styles in `.vue` files for component-specific styling
+- Define TypeScript interfaces for all data models in a dedicated `types` folder
+- Use `v-bind` shorthand `:` and `v-on` shorthand `@` in templates
+
+## Learning Reminders
+
+- When I write code incorrectly, point it out and explain the correct 
+  Vue.js pattern rather than just fixing it
+- If there is a more idiomatic Vue way to do something I am attempting, 
+  suggest it even if my approach would work
+- Remind me about the `.value` requirement when accessing refs in script, 
+  and when it is NOT needed in templates
+- Flag any patterns that might cause memory leaks or reactivity issues
+- When I am working with Firebase, remind me to clean up listeners 
+  in `onUnmounted()`
+
+---
+
+## What NOT to Do
+
+- Do not produce complete page or feature implementations unless asked
+- Do not use the Options API
+- Do not use `var` — use `const` or `let`
+- Do not use inline styles for static styling
+- Do not skip TypeScript types to save time
+- Do not use `any` as a TypeScript type
+- Do not access reactive state outside of Vue's reactivity system
